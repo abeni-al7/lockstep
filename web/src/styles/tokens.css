@@ -1,0 +1,45 @@
+/* Lockstep: a stage manager's prompt book. White page, graphite ink, a faint
+   red margin rule, stage-black rail. Colour carries lock impact, taken from
+   cue lights: red stops everything, amber stops writes, work-light blue only
+   holds up other schema changes. GO green is reserved for the statement
+   under the cursor. */
+:root {
+  --page: #fbfbfa;
+  --page-2: #f2f2f0;
+  --page-3: #e9e9e6;
+  --ink: #212126;
+  --ink-2: #48484f;
+  --ink-3: #66666f;
+  --hairline: rgba(33, 33, 38, 0.12);
+  --hairline-2: rgba(33, 33, 38, 0.22);
+  --margin-rule: #e6aaa6;
+
+  --rail: #1b1a20;
+  --rail-2: #2a2930;
+  --rail-ink: #eeedf1;
+  --rail-ink-2: #aeacb8;
+
+  --cue-red: #c8302b;
+  --cue-red-tint: #fbe9e7;
+  --cue-amber: #dc9a12;
+  --cue-amber-ink: #835500;
+  --cue-amber-tint: #fdf3dc;
+  --work-blue: #6d95c8;
+  --work-blue-ink: #2d5788;
+  --go: #2c8549;
+  --go-tint: #e5f2e8;
+
+  --font: 'Schibsted Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+  --script: 'Courier Prime', ui-monospace, monospace;
+
+  --t-xs: 0.75rem;
+  --t-sm: 0.8125rem;
+  --t-md: 0.875rem;
+  --t-lg: 1rem;
+  --t-xl: 1.25rem;
+  --t-2xl: 1.75rem;
+
+  --line: 22px; /* editor line height; the margin is measured in it */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --fast: 160ms;
+}
