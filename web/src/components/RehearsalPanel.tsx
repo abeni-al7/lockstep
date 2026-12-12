@@ -55,7 +55,7 @@ export function RehearsalPanel({ analysis, setup, onSetup, run, checks, onRun, o
           {busy
             ? 'Running in the sandbox. The first run after a quiet spell can take a minute while the server wakes.'
             : result
-              ? `Postgres ${result.postgres}, ${Math.round(result.ms)} ms. ${checks?.length ?? 0} statements compared, ${agree} matched the prediction.`
+              ? `Postgres ${result.postgres}. The migration took ${Math.round(result.ms)} ms. ${checks?.length ?? 0} statements compared, ${agree} matched the prediction.`
               : !available
                 ? 'Rehearsal needs the Lockstep server. Run it locally with SANDBOX_DATABASE_URL set.'
                 : ''}
