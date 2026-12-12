@@ -4,6 +4,7 @@ import { serve } from '@hono/node-server'
 import postgres from 'postgres'
 import type { Context } from 'hono'
 import { createApp } from './app.ts'
+import { insideDir } from './paths.ts'
 import { DEFAULT_LIMITS, rehearse } from './rehearse.ts'
 
 const url = process.env.SANDBOX_DATABASE_URL
@@ -32,7 +33,7 @@ async function serveStatic(c: Context): Promise<Response | undefined> {
   if (!webDir) return undefined
   const rel = normalize(decodeURIComponent(new URL(c.req.url).pathname)).replace(/^([/\\])+/, '')
   let file = join(webDir, rel || 'index.html')
-  if (!file.startsWith(webDir)) return undefined
+  if (!insideDir(webDir, file)) return undefined
   let body: Buffer
   try {
     body = await readFile(file)
