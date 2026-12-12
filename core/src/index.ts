@@ -1,4 +1,4 @@
-import pg from 'libpg-query'
+import { loadModule, parse } from 'libpg-query'
 import type { Analysis, Options, Parsed } from './analyze.ts'
 import { analyzeParsed } from './analyze.ts'
 
@@ -19,11 +19,17 @@ export class SqlSyntaxError extends Error {
   }
 }
 
+/** Loads the parser. In Node it finds its own WebAssembly file; a browser
+ * build passes the compiled module (or its bytes) fetched from its own URL. */
+export async function loadParser(wasm?: WebAssembly.Module | ArrayBuffer): Promise<void> {
+  await loadModule(wasm ? { wasm } : undefined)
+}
+
 /** Parses with Postgres's own grammar (libpg_query, Postgres 18). */
 export async function parseSql(sql: string): Promise<Parsed> {
   if (sql.length > MAX_SQL) throw new SqlSyntaxError('That migration is over 512 KB. Split it, or analyse one file at a time.')
   try {
-    return (await pg.parse(sql)) as Parsed
+    return (await parse(sql)) as Parsed
   } catch (e) {
     const err = e as { message?: string; sqlDetails?: { cursorPosition?: number } }
     const pos = err.sqlDetails?.cursorPosition
