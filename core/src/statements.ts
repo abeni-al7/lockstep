@@ -271,7 +271,11 @@ export function classify(stmt: Node, ctx: Ctx): Effect {
       const t = relName(s.relation)
       const e = empty(s.concurrent ? 'REFRESH CONCURRENTLY' : 'REFRESH MATERIALIZED VIEW')
       e.locks.push({ table: t, mode: s.concurrent ? 'EXCLUSIVE' : 'ACCESS EXCLUSIVE' })
-      e.work.push({ table: t, kind: 'rewrite', detail: 'reruns the view query and replaces the contents' })
+      e.work.push(
+        s.concurrent
+          ? { table: t, kind: 'rows', detail: 'reruns the view query and applies the differences row by row' }
+          : { table: t, kind: 'rewrite', detail: 'reruns the view query and replaces the contents' },
+      )
       if (!s.concurrent) {
         e.risks.push({
           rule: 'matview-refresh',
