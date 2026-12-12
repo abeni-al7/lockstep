@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react'
 import type { Analysis } from '@lockstep/core'
-import { Sparkles } from 'lucide-react'
+import { PenLine } from 'lucide-react'
 import { GeminiError, generate, loadKey, saveKey, sqlBlock } from '../lib/gemini.ts'
 import { planPrompt } from '../lib/prompt.ts'
 import { run, type Settings } from '../lib/engine.ts'
@@ -73,7 +73,7 @@ export function Plan({ sql, analysis, settings, onUse }: Props) {
           </button>
         ) : (
           <button type="button" className="button button-primary" disabled={!key.trim() || !analysis?.statements.length} onClick={start}>
-            <Sparkles size={13} aria-hidden /> Write a safer plan
+            <PenLine size={13} aria-hidden /> Write a safer plan
           </button>
         )}
       </div>

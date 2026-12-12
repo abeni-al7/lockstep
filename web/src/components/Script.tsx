@@ -1,5 +1,5 @@
 import { useLayoutEffect, useMemo, useRef } from 'react'
-import { IMPACT_TEXT, type Analysis, type Lane } from '@lockstep/core'
+import { IMPACT_TEXT, impact, type Analysis, type Lane } from '@lockstep/core'
 import { MODE_SHORT, count, bytes as fmtBytes, range, short } from '../lib/format.ts'
 import { lineSpan, predictedAt, runs, type StepCheck } from '../lib/model.ts'
 
@@ -126,14 +126,16 @@ export function Script({ sql, onChange, analysis, stale, current, errorLine, che
           <div className="cues" style={{ position: 'absolute', left: 0, top: 0, width: 56 }}>
             {analysis.statements.map((s, i) => {
               const sev = analysis.findings.find((f) => f.statement === i)?.severity
+              const hits = s.effect.locks.filter((l) => !lanes.find((x) => x.table === l.table)?.fresh).map((l) => impact(l.mode))
+              const cueImpact = hits.includes('reads') ? 'reads' : hits.includes('writes') ? 'writes' : null
               return (
                 <button
                   type="button"
                   key={i}
-                  className={`cue${sev === 'high' ? ' cue-high' : sev === 'medium' ? ' cue-medium' : ''}${current === i ? ' is-current' : ''}`}
+                  className={`cue${cueImpact ? ` cue-${cueImpact}` : ''}${current === i ? ' is-current' : ''}`}
                   style={{ top: y(spans[i]!.first) + 2 }}
                   onClick={() => jump(i)}
-                  aria-label={`Statement ${i + 1}: ${s.label}${sev ? `, ${sev} risk` : ''}`}
+                  aria-label={`Statement ${i + 1}: ${s.label}${cueImpact ? `, blocks ${cueImpact === 'reads' ? 'reads and writes' : 'writes'}` : ''}${sev ? `, ${sev} risk` : ''}`}
                   title={s.label}
                 >
                   {i + 1}

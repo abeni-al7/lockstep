@@ -5,7 +5,7 @@ import { run, loadEngine, type Settings } from './lib/engine.ts'
 import { EXAMPLES } from './lib/examples.ts'
 import { encodeShare, decodeShare, MAX_SHARE } from './lib/share.ts'
 import { requestRehearsal, RehearsalError } from './lib/api.ts'
-import { compare, lineSpan, statementAt } from './lib/model.ts'
+import { compare, cueSheet, lineSpan, statementAt } from './lib/model.ts'
 import { Script } from './components/Script.tsx'
 import { Order } from './components/Order.tsx'
 import { Findings } from './components/Findings.tsx'
@@ -52,6 +52,7 @@ export function App() {
   const [rehearsal, setRehearsal] = useState<RunState>({ kind: 'idle' })
   const [rehearsedSql, setRehearsedSql] = useState<string | null>(null)
   const [previous, setPrevious] = useState<string | null>(null)
+  const [exampleId, setExampleId] = useState<string | null>(() => (localStorage.getItem(DRAFT) === null ? EXAMPLES[0]!.id : null))
   const [toast, setToast] = useState('')
   const editor = useRef<HTMLTextAreaElement | null>(null)
   const abort = useRef<AbortController | null>(null)
@@ -159,12 +160,14 @@ export function App() {
     if (!ex) return
     setSql(ex.sql)
     setSetup(ex.setup)
+    setExampleId(ex.id)
     setPrevious(null)
     setLine(1)
   }
 
-  const findingCount = analysis && !error ? analysis.findings.length : 0
-  const highCount = analysis && !error ? analysis.findings.filter((f) => f.severity === 'high').length : 0
+  const sheet = useMemo(() => (analysis && !error ? cueSheet(analysis) : []), [analysis, error])
+  const findingCount = sheet.length
+  const highCount = sheet.filter((e) => e.severity === 'high').length
 
   return (
     <div className="app">
@@ -179,9 +182,9 @@ export function App() {
         <div className="rail-controls">
           <label className="field-inline">
             <span>Example</span>
-            <select value="" onChange={(e) => pickExample(e.target.value)} aria-label="Load an example">
+            <select value={exampleId ?? ''} onChange={(e) => pickExample(e.target.value)} aria-label="Example migration">
               <option value="" disabled>
-                Load...
+                Your migration
               </option>
               {EXAMPLES.map((e) => (
                 <option key={e.id} value={e.id}>
@@ -220,6 +223,7 @@ export function App() {
       </header>
 
       <Order
+        stale={!!error}
         analysis={analysis}
         error={error?.message ?? null}
         previous={previous}
@@ -232,7 +236,10 @@ export function App() {
       <main className="workspace">
         <Script
           sql={sql}
-          onChange={setSql}
+          onChange={(v) => {
+            setSql(v)
+            setExampleId(null)
+          }}
           analysis={analysis}
           stale={!!error}
           current={current}
@@ -279,7 +286,7 @@ export function App() {
             ))}
           </div>
           <div className="panel" role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
-            {tab === 'findings' && <Findings analysis={analysis} current={current} onJump={jump} />}
+            {tab === 'findings' && <Findings analysis={analysis} error={error} current={current} onJump={jump} />}
             {tab === 'rehearsal' && (
               <RehearsalPanel
                 analysis={analysis}
@@ -287,6 +294,7 @@ export function App() {
                 onSetup={setSetup}
                 run={rehearsal}
                 checks={checks}
+                changed={rehearsal.kind === 'done' && rehearsedSql !== sql}
                 onRun={rehearse}
                 onCancel={() => abort.current?.abort()}
                 onJump={jump}
@@ -301,6 +309,7 @@ export function App() {
                 onUse={(planned) => {
                   setPrevious(sql)
                   setSql(planned)
+                  setExampleId(null)
                   setLine(1)
                 }}
               />

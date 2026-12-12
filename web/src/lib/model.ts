@@ -201,3 +201,53 @@ export function laneSummary(a: Analysis, lane: Lane): string {
   }
   return cap(parts.join(', '))
 }
+
+export interface Entry {
+  key: string
+  /** Statement indexes this entry is about, in order. */
+  statements: number[]
+  severity: 'high' | 'medium' | 'low'
+  title: string
+  detail: string
+  note?: string
+  fix?: string
+  estimate?: [number, number]
+}
+
+const ORDER = { high: 0, medium: 1, low: 2 } as const
+
+/** Findings as the cue sheet lists them. "Table stays locked while statement
+ * N works" repeats for every slow statement in a transaction; those become
+ * one entry per table that names all the statements. */
+export function cueSheet(a: Analysis): Entry[] {
+  const out: Entry[] = []
+  const held = new Map<string, Entry>()
+  for (const f of a.findings) {
+    const s = a.statements[f.statement]
+    if (f.rule === 'lock-held-during-work' && f.table) {
+      const key = `held:${f.table}`
+      const prev = held.get(key)
+      if (prev) {
+        prev.statements.push(f.statement)
+        if (ORDER[f.severity] < ORDER[prev.severity]) prev.severity = f.severity
+        if (!f.note) prev.note = undefined
+        continue
+      }
+      const e: Entry = { key, statements: [f.statement], severity: f.severity, title: f.title, detail: f.detail, note: f.note, estimate: s?.estimate }
+      held.set(key, e)
+      out.push(e)
+      continue
+    }
+    out.push({ key: `${f.rule}:${f.statement}:${out.length}`, statements: [f.statement], severity: f.severity, title: f.title, detail: f.detail, note: f.note, fix: f.fix, estimate: s?.estimate })
+  }
+  for (const e of held.values()) {
+    if (e.statements.length < 2) continue
+    const t = short(e.key.slice(5))
+    const list = e.statements.map((i) => i + 1)
+    const names = `${list.slice(0, -1).join(', ')} and ${list[list.length - 1]}`
+    e.title = `${t} stays locked while statements ${names} do slow work`
+    e.detail = `Locks last until the transaction commits. ${t} was locked by an earlier statement in this transaction, so it stays locked for as long as each of these statements takes. Move the slow steps into their own transactions, or run them first.`
+    e.estimate = undefined
+  }
+  return out.sort((x, y) => ORDER[x.severity] - ORDER[y.severity] || x.statements[0]! - y.statements[0]!)
+}

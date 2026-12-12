@@ -119,3 +119,20 @@ describe('share links', () => {
     expect(await decodeShare('#sql=!!!')).toBeNull()
   })
 })
+
+describe('cue sheet', () => {
+  it('merges repeated held-lock findings into one entry per table', async () => {
+    const { cueSheet } = await import('../src/lib/model.ts')
+    const sql = `ALTER TABLE users ADD COLUMN a int;
+CREATE INDEX i1 ON orders (a);
+CREATE INDEX i2 ON orders (b);
+UPDATE orders SET a = 1;`
+    const a = await analyze(sql, { transaction: 'single' })
+    const held = a.findings.filter((f) => f.rule === 'lock-held-during-work' && f.table?.endsWith('users'))
+    expect(held.length).toBeGreaterThan(1)
+    const entries = cueSheet(a).filter((e) => e.key.startsWith('held:') && e.key.endsWith('users'))
+    expect(entries).toHaveLength(1)
+    expect(entries[0]!.statements).toEqual(held.map((f) => f.statement))
+    expect(entries[0]!.title).toMatch(/^users stays locked while statements 2, 3 and 4 do slow work$/)
+  })
+})
