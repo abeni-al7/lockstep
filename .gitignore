@@ -1,0 +1,17 @@
+# kept out of the repo
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+.DS_Store
+.rederive/
+coverage/
+*.tsbuildinfo
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+**/.impeccable/questions/
+**/.impeccable/mocks/
+**/.impeccable/review/
+dist/
