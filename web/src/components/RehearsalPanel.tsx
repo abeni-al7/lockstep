@@ -147,7 +147,7 @@ export function RehearsalPanel({ analysis, setup, onSetup, run, checks, changed,
           </table>
           </div>
           <p className="status" style={{ marginTop: 10 }}>
-            In the margin, a filled diamond marks a statement where the sandbox took the lock Lockstep predicted; a hollow red one marks a difference.
+            In the margin, a filled diamond marks a statement where the sandbox took the lock Lockstep predicted; a hollow ink one marks a difference.
           </p>
         </>
       )}
