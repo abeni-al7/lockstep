@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T02:11:55+00:00",
+  "title": "Design System: Lockstep",
+  "extensions": {
+    "colorMeta": {
+      "page": {
+        "role": "neutral",
+        "displayName": "Page",
+        "canonical": "#fbfbfa",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a4",
+          "#c9c9c8",
+          "#eeeeed"
+        ]
+      },
+      "page-2": {
+        "role": "neutral",
+        "displayName": "Page Shade",
+        "canonical": "#f2f2f0",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828281",
+          "#a5a5a4",
+          "#c9c9c8",
+          "#eeeeed"
+        ]
+      },
+      "page-3": {
+        "role": "neutral",
+        "displayName": "Page Deep",
+        "canonical": "#e9e9e6",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616160",
+          "#828281",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#efefec"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Graphite Ink",
+        "canonical": "#212126",
+        "tonalRamp": [
+          "#0b0b0e",
+          "#242429",
+          "#414146",
+          "#616164",
+          "#828285",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#48484f",
+        "tonalRamp": [
+          "#0b0b0e",
+          "#242429",
+          "#414148",
+          "#606067",
+          "#828287",
+          "#a4a4a8",
+          "#c9c9cb",
+          "#eeeeef"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "canonical": "#66666f",
+        "tonalRamp": [
+          "#0b0b0e",
+          "#252429",
+          "#414148",
+          "#606069",
+          "#818189",
+          "#a4a4ab",
+          "#c8c8cd",
+          "#eeeef1"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgba(33, 33, 38, 0.12)",
+        "tonalRamp": [
+          "#0b0b0e",
+          "#242429",
+          "#414146",
+          "#616164",
+          "#828285",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "hairline-2": {
+        "role": "neutral",
+        "displayName": "Hairline 2",
+        "canonical": "rgba(33, 33, 38, 0.22)",
+        "tonalRamp": [
+          "#0b0b0e",
+          "#242429",
+          "#414146",
+          "#616164",
+          "#828285",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "margin-rule": {
+        "role": "neutral",
+        "displayName": "Margin Rule",
+        "canonical": "#e6aaa6",
+        "tonalRamp": [
+          "#0f0909",
+          "#2a2322",
+          "#4e3d3c",
+          "#755957",
+          "#9e7774",
+          "#ca9692",
+          "#f2b9b5",
+          "#ffe1de"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Stage Black",
+        "canonical": "#1b1a20",
+        "tonalRamp": [
+          "#0b0a0f",
+          "#25242a",
+          "#424146",
+          "#616165",
+          "#828285",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "rail-2": {
+        "role": "neutral",
+        "displayName": "Rail Shade",
+        "canonical": "#2a2930",
+        "tonalRamp": [
+          "#0b0a0f",
+          "#25242b",
+          "#424147",
+          "#616066",
+          "#828286",
+          "#a5a5a7",
+          "#c9c9ca",
+          "#eeeef0"
+        ]
+      },
+      "rail-ink": {
+        "role": "primary",
+        "displayName": "Rail Ink",
+        "canonical": "#eeedf1",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616162",
+          "#828284",
+          "#a5a4a7",
+          "#c9c8cc",
+          "#efeef2"
+        ]
+      },
+      "rail-ink-2": {
+        "role": "neutral",
+        "displayName": "Rail Ink 2",
+        "canonical": "#aeacb8",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424145",
+          "#616067",
+          "#82818a",
+          "#a5a3af",
+          "#c9c7d2",
+          "#efedf6"
+        ]
+      },
+      "cue-red": {
+        "role": "secondary",
+        "displayName": "Cue Red",
+        "canonical": "#c8302b",
+        "tonalRamp": [
+          "#210000",
+          "#4c0304",
+          "#7b1412",
+          "#ae2623",
+          "#d64f45",
+          "#ef8175",
+          "#ffb0a5",
+          "#ffded6"
+        ]
+      },
+      "cue-amber": {
+        "role": "secondary",
+        "displayName": "Cue Amber",
+        "canonical": "#dc9a12",
+        "tonalRamp": [
+          "#100a02",
+          "#2f230f",
+          "#553d15",
+          "#7e5918",
+          "#aa7818",
+          "#d89713",
+          "#f6be65",
+          "#ffe7a3"
+        ]
+      },
+      "cue-amber-ink": {
+        "role": "secondary",
+        "displayName": "Deep Amber",
+        "canonical": "#835500",
+        "tonalRamp": [
+          "#170700",
+          "#381e00",
+          "#5d3900",
+          "#845604",
+          "#a17a46",
+          "#be9f78",
+          "#dcc5a9",
+          "#faecdb"
+        ]
+      },
+      "cue-amber-tint": {
+        "role": "secondary",
+        "displayName": "Amber Tint",
+        "canonical": "#fdf3dc",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262522",
+          "#43423f",
+          "#63615c",
+          "#868279",
+          "#aaa598",
+          "#d0c8b7",
+          "#f7eed7"
+        ]
+      },
+      "work-blue": {
+        "role": "secondary",
+        "displayName": "Work-Light Blue",
+        "canonical": "#6d95c8",
+        "tonalRamp": [
+          "#070b12",
+          "#1a2635",
+          "#30435c",
+          "#486386",
+          "#6185b2",
+          "#83a8d7",
+          "#aeccf3",
+          "#daf1ff"
+        ]
+      },
+      "go": {
+        "role": "tertiary",
+        "displayName": "GO Green",
+        "canonical": "#2c8549",
+        "tonalRamp": [
+          "#001003",
+          "#032e12",
+          "#124f27",
+          "#23733e",
+          "#49955e",
+          "#7ab588",
+          "#aad6b3",
+          "#daf8df"
+        ]
+      },
+      "go-tint": {
+        "role": "tertiary",
+        "displayName": "GO Tint",
+        "canonical": "#e5f2e8",
+        "tonalRamp": [
+          "#0a0b0b",
+          "#242524",
+          "#414241",
+          "#5f6260",
+          "#7f8480",
+          "#a0a7a1",
+          "#c2ccc4",
+          "#e5f2e8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Running-order verdict and panel headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Finding titles on the cue sheet."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Interface prose; 62 to 66ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, tabs, field labels, meta lines."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Cue numbers, fix labels, tab counts."
+      },
+      "script": {
+        "displayName": "Script",
+        "purpose": "The SQL editor; the 22px line is the margin's unit."
+      },
+      "script-block": {
+        "displayName": "Script block",
+        "purpose": "Safer fixes and SQL output blocks."
+      },
+      "script-name": {
+        "displayName": "Script name",
+        "purpose": "Table names in margin heads and summary chips."
+      }
+    },
+    "shadows": [
+      {
+        "name": "scroll-edge",
+        "value": "radial-gradient(farthest-side at 0 50%, rgba(33, 33, 38, 0.18), transparent) left / 10px 100% no-repeat scroll",
+        "purpose": "Edge hint on wide rehearsal tables, only while more content remains. The system is otherwise flat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "State transitions on buttons and disclosures."
+      },
+      {
+        "name": "fast",
+        "value": "160ms",
+        "purpose": "Default duration; reduced to 0.01ms under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "rail-wrap",
+        "value": "1100px"
+      },
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "compact",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button (page)",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The page's primary action: ink fill, page text.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Apply fix</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 14px;border:1px solid var(--hairline-2,rgba(33,33,38,.22));border-radius:6px;background:var(--page,#fbfbfa);color:var(--ink,#212126);font:550 .8125rem/1 'Schibsted Grotesk Variable',ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:background-color 160ms cubic-bezier(.16,1,.3,1)}.ds-btn:hover{background:var(--page-2,#f2f2f0)}.ds-btn:focus-visible{outline:2px solid var(--ink,#212126);outline-offset:2px}.ds-btn-primary{border-color:var(--ink,#212126);background:var(--ink,#212126);color:var(--page,#fbfbfa)}.ds-btn-primary:hover{background:#000}"
+    },
+    {
+      "name": "Primary Button (rail)",
+      "kind": "button",
+      "refersTo": "button-primary-rail",
+      "description": "Rehearse on the black rail: light rail ink fill, rail-black text.",
+      "html": "<div class=\"ds-rail\"><button class=\"ds-btn ds-btn-rail\">Rehearse</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 14px;border:1px solid var(--hairline-2,rgba(33,33,38,.22));border-radius:6px;background:var(--page,#fbfbfa);color:var(--ink,#212126);font:550 .8125rem/1 'Schibsted Grotesk Variable',ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:background-color 160ms cubic-bezier(.16,1,.3,1)}.ds-btn:hover{background:var(--page-2,#f2f2f0)}.ds-btn:focus-visible{outline:2px solid var(--ink,#212126);outline-offset:2px}.ds-rail{background:var(--rail,#1b1a20);padding:12px 20px}.ds-btn-rail{border-color:var(--rail-ink,#eeedf1);background:var(--rail-ink,#eeedf1);color:var(--rail,#1b1a20)}.ds-btn-rail:hover{background:#fff}.ds-btn-rail:focus-visible{outline-color:var(--rail-ink,#eeedf1)}"
+    },
+    {
+      "name": "Default Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Secondary actions such as Copy on fixes.",
+      "html": "<button class=\"ds-btn\">Copy</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 14px;border:1px solid var(--hairline-2,rgba(33,33,38,.22));border-radius:6px;background:var(--page,#fbfbfa);color:var(--ink,#212126);font:550 .8125rem/1 'Schibsted Grotesk Variable',ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:background-color 160ms cubic-bezier(.16,1,.3,1)}.ds-btn:hover{background:var(--page-2,#f2f2f0)}.ds-btn:focus-visible{outline:2px solid var(--ink,#212126);outline-offset:2px}"
+    },
+    {
+      "name": "Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Text field and paste area on the page.",
+      "html": "<input class=\"ds-input\" placeholder=\"Gemini API key\">",
+      "css": ".ds-input{width:100%;padding:8px 10px;border:1px solid var(--hairline-2,rgba(33,33,38,.22));border-radius:6px;background:var(--page,#fbfbfa);color:var(--ink,#212126);font:400 .875rem/1.5 'Schibsted Grotesk Variable',ui-sans-serif,sans-serif}.ds-input:focus{outline:2px solid var(--ink,#212126);outline-offset:-1px}"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Side panel tabs; selected is ink with a 2px ink underline.",
+      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab\" aria-selected=\"true\">Findings <span class=\"ds-count ds-count-high\">8</span></button><button class=\"ds-tab\">Rehearsal</button><button class=\"ds-tab\">Safer plan</button></div>",
+      "css": ".ds-tabs{display:flex;gap:4px;padding:0 16px;border-bottom:1px solid var(--hairline,rgba(33,33,38,.12));background:var(--page-2,#f2f2f0)}.ds-tab{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 10px;border:0;background:none;color:var(--ink-2,#48484f);font:550 .8125rem 'Schibsted Grotesk Variable',sans-serif;cursor:pointer}.ds-tab:hover{color:var(--ink,#212126)}.ds-tab:focus-visible{outline:2px solid var(--ink,#212126);outline-offset:2px}.ds-tab[aria-selected=true]{color:var(--ink,#212126)}.ds-tab[aria-selected=true]::after{content:'';position:absolute;left:10px;right:10px;bottom:-1px;height:2px;background:var(--ink,#212126)}.ds-count{min-width:18px;padding:0 5px;border-radius:999px;background:var(--page-3,#e9e9e6);font-size:.75rem;text-align:center}.ds-count-high{background:var(--ink,#212126);color:var(--page,#fbfbfa)}"
+    },
+    {
+      "name": "Order Table Chip",
+      "kind": "chip",
+      "refersTo": "order-table",
+      "description": "Summary chip: impact key, table name in script, consequence in words.",
+      "html": "<span class=\"ds-chip\"><i class=\"ds-key ds-key-reads\"></i><strong>users</strong> Offline for statements 1-6</span> <span class=\"ds-chip\"><i class=\"ds-key ds-key-writes\"></i><strong>orders</strong> Read-only for statements 2-5</span> <span class=\"ds-chip\"><i class=\"ds-key ds-key-ddl\"></i><strong>events</strong> Schema changes wait</span>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;gap:8px;padding:3px 10px 3px 6px;border:1px solid var(--hairline,rgba(33,33,38,.12));border-radius:999px;color:var(--ink,#212126);font:400 .8125rem 'Schibsted Grotesk Variable',sans-serif}.ds-chip strong{font-family:'Courier Prime',monospace;font-weight:700}.ds-key{display:inline-block;width:8px;height:16px;border-radius:1px}.ds-key-reads{background:var(--cue-red,#c8302b)}.ds-key-writes{border:1px solid var(--cue-amber,#dc9a12);background:repeating-linear-gradient(135deg,var(--cue-amber,#dc9a12) 0 2px,var(--cue-amber-tint,#fdf3dc) 2px 5px)}.ds-key-ddl{width:3px;margin:0 2px;background:var(--work-blue,#6d95c8)}"
+    },
+    {
+      "name": "Cue Sheet Row",
+      "kind": "custom",
+      "refersTo": "cue-box",
+      "description": "A finding: boxed cue numbers, title, ink severity, explanation, safer fix.",
+      "html": "<ol class=\"ds-sheet\"><li class=\"ds-row ds-current\"><div><button class=\"ds-cue ds-cue-current\">2</button></div><div><h3 class=\"ds-title\">Writes to orders stop while the foreign key is checked</h3><p class=\"ds-meta\"><span class=\"ds-sev ds-sev-high\">High risk</span></p><p class=\"ds-detail\">Add it as NOT VALID, then VALIDATE it in a separate transaction.</p><pre class=\"ds-pre\">ALTER TABLE orders VALIDATE CONSTRAINT orders_user_id_fkey;</pre></div></li><li class=\"ds-row\"><div><button class=\"ds-cue\">3</button></div><div><h3 class=\"ds-title\">Index build blocks writes</h3><p class=\"ds-meta\"><span class=\"ds-sev ds-sev-medium\">Medium risk</span></p></div></li></ol>",
+      "css": ".ds-sheet{margin:0;padding:0;list-style:none;border-top:1px solid var(--hairline-2,rgba(33,33,38,.22));font-family:'Schibsted Grotesk Variable',sans-serif;color:var(--ink,#212126)}.ds-row{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:16px 0 18px;border-bottom:1px solid var(--hairline,rgba(33,33,38,.12))}.ds-cue{display:grid;place-items:center;min-width:26px;height:22px;padding:0 4px;border:1.5px solid var(--hairline-2,rgba(33,33,38,.22));border-radius:4px;background:var(--page,#fbfbfa);color:var(--ink,#212126);font-size:.75rem;font-weight:650;cursor:pointer}.ds-cue:hover{border-color:var(--ink-2,#48484f)}.ds-cue:focus-visible{outline:2px solid var(--ink,#212126);outline-offset:2px}.ds-cue-current{border-color:var(--go,#2c8549);background:var(--go,#2c8549);color:#fff}.ds-title{margin:0;font-size:1rem;font-weight:620;line-height:1.35}.ds-current .ds-title{text-decoration:underline;text-decoration-color:var(--go,#2c8549);text-decoration-thickness:1.5px;text-underline-offset:4px}.ds-meta{margin:2px 0 6px;font-size:.8125rem;color:var(--ink-2,#48484f)}.ds-sev{display:inline-flex;align-items:center;gap:6px}.ds-sev::before{content:'';width:7px;height:7px;border:1.5px solid currentColor;border-radius:1px}.ds-sev-high{color:var(--ink,#212126);font-weight:700}.ds-sev-high::before{background:currentColor}.ds-sev-medium{color:var(--ink,#212126);font-weight:600}.ds-sev-medium::before{background:linear-gradient(to top,currentColor 50%,transparent 50%)}.ds-detail{margin:0;color:var(--ink-2,#48484f);font-size:.875rem}.ds-pre{margin:12px 0 0;padding:10px 12px;border:1px solid var(--hairline,rgba(33,33,38,.12));border-radius:6px;background:var(--page-2,#f2f2f0);font:13px/1.55 'Courier Prime',monospace;white-space:pre;overflow-x:auto}"
+    },
+    {
+      "name": "Lock Margin",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Per-table margin columns with lock brackets, GO ticks and rehearsal diamonds, measured in the 22px editor line.",
+      "html": "<div class=\"ds-margin\"><svg width=\"180\" height=\"176\"><defs><pattern id=\"ds-hatch\" width=\"5\" height=\"5\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><rect width=\"5\" height=\"5\" fill=\"#fdf3dc\"/><rect width=\"2\" height=\"5\" fill=\"#dc9a12\"/></pattern></defs><line x1=\"59.5\" x2=\"59.5\" y1=\"0\" y2=\"176\" stroke=\"rgba(33,33,38,.12)\"/><line x1=\"119.5\" x2=\"119.5\" y1=\"0\" y2=\"176\" stroke=\"rgba(33,33,38,.12)\"/><rect x=\"10\" y=\"12\" width=\"10\" height=\"150\" rx=\"1\" fill=\"#c8302b\"/><line x1=\"2\" x2=\"10\" y1=\"12.5\" y2=\"12.5\" stroke=\"#2c8549\" stroke-width=\"2.5\"/><text x=\"24\" y=\"23\" class=\"ds-go\">AX</text><line x1=\"8\" x2=\"22\" y1=\"162.5\" y2=\"162.5\" stroke=\"#66666f\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"56\" width=\"10\" height=\"100\" rx=\"1\" fill=\"url(#ds-hatch)\" stroke=\"#dc9a12\"/><line x1=\"62\" x2=\"70\" y1=\"56.5\" y2=\"56.5\" stroke=\"#48484f\" stroke-width=\"1.5\"/><text x=\"84\" y=\"67\" class=\"ds-go\">SRX</text><line x1=\"68\" x2=\"82\" y1=\"156.5\" y2=\"156.5\" stroke=\"#66666f\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"100\" width=\"4\" height=\"40\" rx=\"1\" fill=\"#6d95c8\"/><text x=\"138\" y=\"111\" class=\"ds-go\">SUE</text><rect x=\"46.5\" y=\"23.5\" width=\"7\" height=\"7\" transform=\"rotate(45 50 27)\" fill=\"#212126\"/><rect x=\"106.5\" y=\"67.5\" width=\"7\" height=\"7\" transform=\"rotate(45 110 71)\" fill=\"#fbfbfa\" stroke=\"#212126\" stroke-width=\"1.5\"/></svg></div>",
+      "css": ".ds-margin{display:inline-block;border-left:1px solid var(--margin-rule,#e6aaa6);background:var(--page,#fbfbfa)}.ds-go{fill:var(--ink-2,#48484f);font:650 10px 'Schibsted Grotesk Variable',sans-serif}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Prompt Book",
+    "overview": "Lockstep reads a migration the way a stage manager reads a prompt book. Statements are cues, tables are departments, and a lock is a bracket ruled in the margin from the GO to the release. The page is white, the ink is graphite, a faint red rule separates the script from the margin, and a stage-black rail runs across the top like the wings. Everything on the page is drawn with 1px hairlines; the only filled shapes are the brackets themselves and the cue under the cursor.\n\nColour is a cue light, not decoration. Three impact colours tell you what a table loses, and each carries its own shape so nothing depends on hue: a solid red bar, an amber hatched bar, a thin blue line. One reserved green marks the statement under the cursor. Everything else, including how serious a finding is, is said in ink, weight and words. The surface is dense and calm, built for a reviewer with a pull request open beside it in daylight.\n\nThe world rejects the dark IDE costume and the linter's flat list of rule names. Prediction and rehearsal sit in the same registration, and table columns never move between the two.",
+    "keyCharacteristics": [
+      "Light prompt-book page, graphite ink, stage-black rail.",
+      "Cue-light impact colours, each with its own fill pattern and width.",
+      "One reserved GO green for the current statement.",
+      "Hairline-ruled sheets and margins; no cards, no shadows.",
+      "Courier Prime for anything that is script; Schibsted Grotesk for everything that is interface."
+    ],
+    "rules": [
+      {
+        "name": "The Cue Light Rule",
+        "body": "Red means reads stop, hatched amber means writes stop, thin blue means only schema changes wait. These three colours never mean anything else, and each always comes with its own shape and a text label.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Green Rule",
+        "body": "GO green belongs only to the statement under the cursor. Never use it for success, safety, a passing rehearsal or a link.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Severity Rule",
+        "body": "Severity is ink and weight, never colour: high is ink, 700 weight and a filled square; medium is ink, 600 weight and a half-filled square; low is secondary ink, regular weight and an open square.",
+        "section": "colors"
+      },
+      {
+        "name": "The Typewriter Rule",
+        "body": "Anything the user could paste into psql is Courier Prime; nothing else is. Table names count as script.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Size Label Rule",
+        "body": "Margin labels (GO ticks, lock-mode abbreviations) keep one size (10px, 650) wherever they appear.",
+        "section": "typography"
+      },
+      {
+        "name": "The Registration Rule",
+        "body": "Table columns in the margin never move, reorder or resize between analysis and rehearsal. Rehearsal results are drawn in the same column, on the same line, as the prediction.",
+        "section": "layout"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Structure is drawn with 1px hairlines. A heavier line (1.5px) is reserved for cue boxes, severity marks and the error notice.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** pair every impact colour with its pattern and a text label: solid red, hatched amber, thin blue.",
+      "**Do** use GO green only for the statement under the cursor: gutter cue, caret, line band, margin tick, sheet cue, finding-title underline.",
+      "**Do** make primaries ink on the page and rail ink on the black rail.",
+      "**Do** say severity with ink, weight and the filled, half-filled or open square.",
+      "**Do** align everything in the editor and margin to the 22px line and keep table columns at 60px in the same order across analysis and rehearsal.",
+      "**Do** set SQL and table names in Courier Prime, everything else in Schibsted Grotesk."
+    ],
+    "donts": [
+      "**Don't** use red, amber or blue for severity, errors, links or emphasis; they mean lock impact only.",
+      "**Don't** use green for success, safety or a passing rehearsal; a match is a filled ink diamond.",
+      "**Don't** put findings in cards or add shadows; rows are separated by hairlines.",
+      "**Don't** switch to a dark editor theme; the page is white and the rail is the only black.",
+      "**Don't** let the analysis layer edit the script; brackets, bands and cues sit beside or behind the text."
+    ]
+  }
+}

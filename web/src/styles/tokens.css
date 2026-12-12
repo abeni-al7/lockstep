@@ -20,12 +20,10 @@
   --rail-ink-2: #aeacb8;
 
   --cue-red: #c8302b;
-  --cue-red-tint: #fbe9e7;
   --cue-amber: #dc9a12;
   --cue-amber-ink: #835500;
   --cue-amber-tint: #fdf3dc;
   --work-blue: #6d95c8;
-  --work-blue-ink: #2d5788;
   --go: #2c8549;
   --go-tint: #e5f2e8;
 
@@ -37,7 +35,6 @@
   --t-md: 0.875rem;
   --t-lg: 1rem;
   --t-xl: 1.25rem;
-  --t-2xl: 1.75rem;
 
   --line: 22px; /* editor line height; the margin is measured in it */
   --ease: cubic-bezier(0.16, 1, 0.3, 1);

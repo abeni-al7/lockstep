@@ -174,8 +174,8 @@ export function App() {
       <header className="rail">
         <span className="brand">
           <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden>
-            <path d="M10 7h5v2h-3v14h3v2h-5z" fill="#d8322b" />
-            <path d="M19 11h3v14h-3z" fill="#e6a420" />
+            <path d="M10 7h5v2h-3v14h3v2h-5z" fill="var(--cue-red)" />
+            <path d="M19 11h3v14h-3z" fill="var(--cue-amber)" />
           </svg>
           Lockstep
         </span>
